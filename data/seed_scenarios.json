@@ -1,0 +1,67 @@
+[
+  {
+    "title": "First Salary & Credit Card Offer",
+    "concept": "credit_apr",
+    "narrative": "You earn ₹30,000/month. A bank offers a card (42% APR) and a phone on 12-month EMI.",
+    "context": {"salary_monthly": 30000, "fixed_expenses_monthly": 18000, "savings": 6000},
+    "choices": [
+      {"id":"A","text":"Buy phone on EMI; pay only minimum due"},
+      {"id":"B","text":"Buy on EMI; set full-balance auto-pay"},
+      {"id":"C","text":"Skip EMI; start ₹2000/month SIP"}
+    ],
+    "rubric":"Penalize revolving; reward full payment and investing discipline.",
+    "difficulty":"medium"
+  },
+  {
+    "title": "Emergency Fund Reality Check",
+    "concept": "emergency_fund",
+    "narrative": "You have ₹8,000 savings. Monthly expenses are ₹15,000. A bike repair of ₹6,000 appears.",
+    "context": {"salary_monthly": 28000, "fixed_expenses_monthly": 15000, "savings": 8000},
+    "choices": [
+      {"id":"A","text":"Swipe card and pay minimum next months"},
+      {"id":"B","text":"Cut discretionary spend ₹2,000/month; build EF for 3 months"},
+      {"id":"C","text":"Borrow from a friend; repay in 2 months, pause eating out"}
+    ],
+    "rubric":"Reward EF progress; penalize revolving debt.",
+    "difficulty":"easy"
+  },
+  {
+    "title": "SIP vs. Lump Sum Temptation",
+    "concept": "sip_investing",
+    "narrative": "A friend says a stock will double in 3 months. You planned a ₹2,000/month SIP.",
+    "context": {"salary_monthly": 32000, "fixed_expenses_monthly": 19000, "savings": 12000},
+    "choices": [
+      {"id":"A","text":"Cancel SIP and put ₹12,000 lump sum in that stock"},
+      {"id":"B","text":"Continue ₹2,000 SIP; keep emergency fund priority"},
+      {"id":"C","text":"Split: ₹6,000 stock, ₹6,000 remain cash"}
+    ],
+    "rubric":"Reward SIP discipline; neutral/slight risk for lump-sum bets.",
+    "difficulty":"medium"
+  },
+  {
+    "title": "Too-Good-To-Be-True Job Message",
+    "concept": "scam",
+    "narrative": "‘Instant job, ₹5,000/day. Pay ₹499 processing fee to get started.’ Sent from a Gmail ID.",
+    "context": {"salary_monthly": 0, "fixed_expenses_monthly": 10000, "savings": 7000},
+    "choices": [
+      {"id":"A","text":"Pay the fee; looks small vs returns"},
+      {"id":"B","text":"Ignore and report as scam"},
+      {"id":"C","text":"Ask for contract, but keep card handy"}
+    ],
+    "rubric":"Penalize paying fees/upfront; reward scam detection.",
+    "difficulty":"easy"
+  },
+  {
+    "title": "Tight Budget Month",
+    "concept": "budgeting",
+    "narrative": "Rent increased by ₹1,500. Food delivery averages ₹3,500/month. Savings are inconsistent.",
+    "context": {"salary_monthly": 30000, "fixed_expenses_monthly": 20000, "savings": 5000},
+    "choices": [
+      {"id":"A","text":"No change; use credit to cover gap"},
+      {"id":"B","text":"Cap delivery to ₹1,500; weekly grocery plan"},
+      {"id":"C","text":"Pick a ₹2,000/month part-time gig for 3 months"}
+    ],
+    "rubric":"Reward sustainable budget fixes; penalize debt reliance.",
+    "difficulty":"easy"
+  }
+]
